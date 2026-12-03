@@ -195,7 +195,7 @@
     .day{
       grid-template-columns:1fr;row-gap:10px;padding:18px 0;
     }
-    .dlabel{flex-direction:row;align-items:baseline;gap:10px}
+    .dlabel{flex-direction:row;align-items:center;justify-content:flex-start;gap:10px}
     .stime{display:inline}
     .slot{min-height:0}
     .people:empty{display:none}
@@ -232,7 +232,7 @@
     <div></div>
     <div class="tick first"><span>10:00</span></div>
     <div class="tick"><span class="start">12:00</span></div>
-    <div class="tick"><span class="start">14:00</span><span style="left:auto;right:0;transform:translateX(calc(50% + 6px))">16:00</span></div>
+    <div class="tick"><span class="start">14:00</span><span style="left:auto;right:0;transform:none">16:00</span></div>
   </div>
 
   <div id="board" class="loading"></div>
